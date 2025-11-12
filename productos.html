@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Productos - DuelaDrops</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="bg-dark text-white">
+
+    <nav class="navbar navbar-expand-lg navbar-dark sticky-top navbar-animated-warm">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">
+                <svg width="220" height="40" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 40">
+                    <defs>
+                        <linearGradient id="logoCircleGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+                            <stop offset="0%" stop-color="#FF7E00"/>
+                            <stop offset="100%" stop-color="#FFC700"/>
+                        </linearGradient>
+                    </defs>
+                    <g>
+                        <circle cx="20" cy="20" r="18" fill="url(#logoCircleGradient)"/>
+                        <path d="M20 2 V38" stroke="rgba(0,0,0,0.5)" stroke-width="2"/>
+                        <path d="M2 20 H38" stroke="rgba(0,0,0,0.5)" stroke-width="2"/>
+                        <path d="M9 4 C 15 18, 15 22, 9 36" stroke="rgba(0,0,0,0.5)" stroke-width="2" fill="none"/>
+                        <path d="M31 4 C 25 18, 25 22, 31 36" stroke="rgba(0,0,0,0.5)" stroke-width="2" fill="none"/>
+                    </g>
+                    <text x="48" y="29" 
+                          font-family="'Oswald', sans-serif" 
+                          font-size="24" 
+                          font-weight="700" 
+                          fill="url(#logoCircleGradient)" 
+                          stroke="black"
+                          stroke-width="0.75px"
+                          letter-spacing="1" 
+                          text-transform="uppercase">
+                        DuelaDrops
+                    </text>
+                </svg>
+            </a>
+            
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Inicio</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="productos.html">Productos</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="acerca.html">Quiénes Somos</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="contacto.html">Contacto</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <main class="container my-5">
+        <h1 class="display-3 text-center mb-5 text-primary fw-bold">NUESTRA COLECCIÓN</h1>
+        
+        <div class="row">
+
+            <div class="col-lg-4 col-md-6 mb-4">
+                <div class="card h-100 shadow-sm bg-darker border-secondary">
+                    <img src="img/tenis-lebron.jpg" class="card-img-top" alt="Nike LeBron XXI">
+                    <div class="card-body d-flex flex-column">
+                        <h5 class="card-title fw-bold text-white">NIKE LEBRON XXI</h5>
+                        <p class="card-text text-light">Poder y fluidez. Diseñados para el Rey, con amortiguación Zoom Air y un diseño ligero.</p>
+                        <button class="btn btn-primary fw-bold mt-auto" data-bs-toggle="modal" data-bs-target="#modalLeBron">
+                            Ver Detalles
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-4 col-md-6 mb-4">
+                <div class="card h-100 shadow-sm bg-darker border-secondary">
+                    <img src="img/tenis-jordan.jpg" class="card-img-top" alt="Air Jordan 1">
+                    <div class="card-body d-flex flex-column">
+                        <h5 class="card-title fw-bold text-white">AIR JORDAN 1 RETRO "CHICAGO"</h5>
+                        <p class="card-text text-light">El ícono. El tenis que lo empezó todo, en el colorway que cambió la historia.</p>
+                        <button class="btn btn-primary fw-bold mt-auto" data-bs-toggle="modal" data-bs-target="#modalJordan">
+                            Ver Detalles
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-4 col-md-6 mb-4">
+                <div class="card h-100 shadow-sm bg-darker border-secondary">
+                    <img src="img/tenis-harden.jpg" class="card-img-top" alt="Adidas Harden Vol. 8">
+                    <div class="card-body d-flex flex-column">
+                        <h5 class="card-title fw-bold text-white">ADIDAS HARDEN VOL. 8</h5>
+                        <p class="card-text text-light">El futuro del básquet. Un diseño revolucionario para uno de los anotadores más letales.</p>
+                        <button class="btn btn-primary fw-bold mt-auto" data-bs-toggle="modal" data-bs-target="#modalHarden">
+                            Ver Detalles
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-4 col-md-6 mb-4">
+                <div class="card h-100 shadow-sm bg-darker border-secondary">
+                    <img src="img/tenis-kd.jpg" class="card-img-top" alt="Nike KD 16">
+                    <div class="card-body d-flex flex-column">
+                        <h5 class="card-title fw-bold text-white">NIKE KD 16 "AUNT PEARL"</h5>
+                        <p class="card-text text-light">Rendimiento letal. La última tecnología para el tiro más suave del juego.</p>
+                        <button class="btn btn-primary fw-bold mt-auto" data-bs-toggle="modal" data-bs-target="#modalKD">
+                            Ver Detalles
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-4 col-md-6 mb-4">
+                <div class="card h-100 shadow-sm bg-darker border-secondary">
+                    <img src="img/tenis-dame.jpg" class="card-img-top" alt="Adidas Dame 8">
+                    <div class="card-body d-flex flex-column">
+                        <h5 class="card-title fw-bold text-white">ADIDAS DAME 8 "DAME TIME"</h5>
+                        <p class="card-text text-light">Hechos para el "clutch". Domina el último cuarto con tracción y respuesta inmediata.</p>
+                        <button class="btn btn-primary fw-bold mt-auto" data-bs-toggle="modal" data-bs-target="#modalDame">
+                            Ver Detalles
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-4 col-md-6 mb-4">
+                <div class="card h-100 shadow-sm bg-darker border-secondary">
+                    <img src="img/tenis-melo.jpg" class="card-img-top" alt="Puma MB.03">
+                    <div class="card-body d-flex flex-column">
+                        <h5 class="card-title fw-bold text-white">PUMA MB.03 "TOXIC"</h5>
+                        <p class="card-text text-light">De otro planeta. El estilo único de LaMelo Ball con la amortiguación Nitro Foam.</p>
+                        <button class="btn btn-primary fw-bold mt-auto" data-bs-toggle="modal" data-bs-target="#modalMelo">
+                            Ver Detalles
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+
+        </div> </main>
+
+    <footer class="bg-dark text-white text-center p-4 mt-auto border-top border-secondary">
+        <div class="container">
+            <p class="mb-0">&copy; 2025 DuelaDrops. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+
+    <div class="modal fade" id="modalLeBron" tabindex="-1">
+        <div class="modal-dialog modal-lg modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title text-primary">NIKE LEBRON XXI</h5>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="row">
+                        <div class="col-md-6">
+                            <img src="img/tenis-lebron-detalle.jpg" class="img-fluid rounded shadow-sm" alt="Detalle LeBron">
+                        </div>
+                        <div class="col-md-6">
+                            <p class="text-light">El LeBron XXI presenta un sistema de cables que funciona con la amortiguación Zoom Air para darte agilidad y explosividad sin exceso de peso.</p>
+                            <ul class="list-unstyled text-light">
+                                <li class="mb-2"><strong class="text-info">Color:</strong> 'Dragon Pearl'</li>
+                                <li class="mb-2"><strong class="text-info">Tecnología:</strong> Zoom Air, Cushlon 2.0</li>
+                                <li class="mb-2"><strong class="text-info">Ideal para:</strong> Jugadores explosivos</li>
+                            </ul>
+                            <h4 class="mt-4 text-primary">Tallas Disponibles (MX):</h4>
+                            <span class="badge bg-info me-1 p-2">26.5</span>
+                            <span class="badge bg-info me-1 p-2">27.0</span>
+                            <span class="badge bg-info me-1 p-2">27.5</span>
+                            <span class="badge bg-info me-1 p-2">28.0</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-outline-light" data-bs-dismiss="modal">Cerrar</button>
+                    <button type="button" class="btn btn-primary fw-bold">Comprar ahora</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal fade" id="modalJordan" tabindex="-1">
+        <div class="modal-dialog modal-lg modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title text-primary">AIR JORDAN 1 RETRO "CHICAGO"</h5>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="row">
+                        <div class="col-md-6">
+                            <img src="img/tenis-jordan-detalle.jpg" class="img-fluid rounded shadow-sm" alt="Detalle Jordan">
+                        </div>
+                        <div class="col-md-6">
+                            <p class="text-light">El ícono que lo cambió todo. La silueta que desafió a la liga y creó la cultura sneaker. Piel premium y la unidad Air-Sole encapsulada.</p>
+                            <ul class="list-unstyled text-light">
+                                <li class="mb-2"><strong class="text-info">Color:</strong> Varsity Red/Black/White</li>
+                                <li class="mb-2"><strong class="text-info">Tecnología:</strong> Air-Sole</li>
+                                <li class="mb-2"><strong class="text-info">Ideal para:</strong> Uso diario, estilo retro</li>
+                            </ul>
+                            <h4 class="mt-4 text-primary">Tallas Disponibles (MX):</h4>
+                            <span class="badge bg-info me-1 p-2">26.0</span>
+                            <span class="badge bg-info me-1 p-2">27.0</span>
+                            <span class="badge bg-info me-1 p-2">28.0</span>
+                            <span class="badge bg-info me-1 p-2">29.0</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-outline-light" data-bs-dismiss="modal">Cerrar</button>
+                    <button type="button" class="btn btn-primary fw-bold">Comprar ahora</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal fade" id="modalHarden" tabindex="-1">
+        <div class="modal-dialog modal-lg modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title text-primary">ADIDAS HARDEN VOL. 8</h5>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="row">
+                        <div class="col-md-6">
+                            <img src="img/tenis-harden-detalle.jpg" class="img-fluid rounded shadow-sm" alt="Detalle Harden">
+                        </div>
+                        <div class="col-md-6">
+                            <p class="text-light">Diseñados para el estilo único de James Harden. El marco de EVA proporciona soporte lateral, mientras que la amortiguación Boost te da un retorno de energía increíble.</p>
+                            <ul class="list-unstyled text-light">
+                                <li class="mb-2"><strong class="text-info">Color:</strong> 'Sculpt'</li>
+                                <li class="mb-2"><strong class="text-info">Tecnología:</strong> Boost, EVA Cage</li>
+                                <li class="mb-2"><strong class="text-info">Ideal para:</strong> Guards, step-backs</li>
+                            </ul>
+                            <h4 class="mt-4 text-primary">Tallas Disponibles (MX):</h4>
+                            <span class="badge bg-info me-1 p-2">27.5</span>
+                            <span class="badge bg-info me-1 p-2">28.5</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-outline-light" data-bs-dismiss="modal">Cerrar</button>
+                    <button type="button" class="btn btn-primary fw-bold">Comprar ahora</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal fade" id="modalKD" tabindex="-1">
+        <div class="modal-dialog modal-lg modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title text-primary">NIKE KD 16 "AUNT PEARL"</h5>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="row">
+                        <div class="col-md-6">
+                            <img src="img/tenis-kd-detalle.jpg" class="img-fluid rounded shadow-sm" alt="Detalle KD">
+                        </div>
+                        <div class="col-md-6">
+                            <p class="text-light">Un tributo a la tía de Kevin Durant. Combina una unidad Zoom Air Strobel con Cushlon para un rendimiento suave y receptivo. El colorway rosa rinde homenaje a la lucha contra el cáncer.</p>
+                            <ul class="list-unstyled text-light">
+                                <li class="mb-2"><strong class="text-info">Color:</strong> Pink Foam/White</li>
+                                <li class="mb-2"><strong class="text-info">Tecnología:</strong> Zoom Air, Cushlon</li>
+                                <li class="mb-2"><strong class="text-info">Ideal para:</strong> Tiradores, aleros</li>
+                            </ul>
+                            <h4 class="mt-4 text-primary">Tallas Disponibles (MX):</h4>
+                            <span class="badge bg-info me-1 p-2">26.0</span>
+                            <span class="badge bg-info me-1 p-2">27.0</span>
+                            <span class="badge bg-info me-1 p-2">28.0</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-outline-light" data-bs-dismiss="modal">Cerrar</button>
+                    <button type="button" class="btn btn-primary fw-bold">Comprar ahora</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal fade" id="modalDame" tabindex="-1">
+        <div class="modal-dialog modal-lg modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title text-primary">ADIDAS DAME 8 "DAME TIME"</h5>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="row">
+                        <div class="col-md-6">
+                            <img src="img/tenis-dame-detalle.jpg" class="img-fluid rounded shadow-sm" alt="Detalle Dame">
+                        </div>
+                        <div class="col-md-6">
+                            <p class="text-light">Para los momentos decisivos. La amortiguación Bounce Pro de doble densidad te da el equilibrio perfecto entre soporte y retorno de energía. La suela está diseñada para frenadas y arranques explosivos.</p>
+                            <ul class="list-unstyled text-light">
+                                <li class="mb-2"><strong class="text-info">Color:</strong> Core Black/Signal Cyan</li>
+                                <li class="mb-2"><strong class="text-info">Tecnología:</strong> Bounce Pro</li>
+                                <li class="mb-2"><strong class="text-info">Ideal para:</strong> Guards, jugadores rápidos</li>
+                            </ul>
+                            <h4 class="mt-4 text-primary">Tallas Disponibles (MX):</h4>
+                            <span class="badge bg-info me-1 p-2">27.0</span>
+                            <span class="badge bg-info me-1 p-2">28.0</span>
+                            <span class="badge bg-info me-1 p-2">29.0</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-outline-light" data-bs-dismiss="modal">Cerrar</button>
+                    <button type="button" class="btn btn-primary fw-bold">Comprar ahora</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal fade" id="modalMelo" tabindex="-1">
+        <div class="modal-dialog modal-lg modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title text-primary">PUMA MB.03 "TOXIC"</h5>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="row">
+                        <div class="col-md-6">
+                            <img src="img/tenis-melo-detalle.jpg" class="img-fluid rounded shadow-sm" alt="Detalle Melo">
+                        </div>
+                        <div class="col-md-6">
+                            <p class="text-light">"Not From Here". El estilo disruptivo de LaMelo Ball se combina con la espuma NITRO™ de Puma para una capacidad de respuesta explosiva y una amortiguación súper ligera. La suela de goma antideslizante te da el agarre que necesitas.</p>
+                            <ul class="list-unstyled text-light">
+                                <li class="mb-2"><strong class="text-info">Color:</strong> Purple Glimmer/Green</li>
+                                <li class="mb-2"><strong class="text-info">Tecnología:</strong> NITRO™ Foam</li>
+                                <li class="mb-2"><strong class="text-info">Ideal para:</strong> Jugadores creativos</li>
+                            </ul>
+                            <h4 class="mt-4 text-primary">Tallas Disponibles (MX):</h4>
+                            <span class="badge bg-info me-1 p-2">26.5</span>
+                            <span class="badge bg-info me-1 p-2">27.0</span>
+                            <span class="badge bg-info me-1 p-2">27.5</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-outline-light" data-bs-dismiss="modal">Cerrar</button>
+                    <button type="button" class="btn btn-primary fw-bold">Comprar ahora</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

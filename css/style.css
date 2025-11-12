@@ -1,0 +1,282 @@
+/* --- IMPORTACIÓN DE FUENTES --- */
+@import url('https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&family=Roboto:wght@400;500&display=swap');
+/* 'Oswald' -> Títulos, 'Roboto' -> Cuerpo */
+
+/* --- PALETA DE COLOR CÁLIDA Y AGRESIVA --- */
+:root {
+    --bs-dark: #111111;
+    --bs-dark-rgb: 17, 17, 17;
+    --bs-primary: #FF003B; /* Rojo Agresivo */
+    --bs-primary-rgb: 255, 0, 59;
+    --bs-secondary: #333333; /* Gris para bordes */
+    --bs-info: #FF7E00; /* Naranja Fuerte */
+    --warm-gold: #FFC700; /* Dorado/Amarillo Cálido */
+    --warm-gold-text: #FFD700; /* Dorado para texto, como colaboradores */
+    --bs-light: #f8f9fa;
+    --bs-body-color: var(--bs-light);
+    --bs-body-bg: var(--bs-dark);
+    --darker: #1a1a1a; /* Color para tarjetas y modales */
+}
+
+/* --- ANIMACIÓN DE GRADIENTE CÁLIDO --- */
+@keyframes warm-gradient-animation {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+/* --- ESTILOS GLOBALES --- */
+body {
+    font-family: 'Roboto', sans-serif;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+main {
+    flex-grow: 1;
+}
+
+h1, h2, h3, h4, h5, h6, .navbar-brand, .btn, .card-title, .modal-title {
+    font-family: 'Oswald', sans-serif;
+    text-transform: uppercase;
+    letter-spacing: 1.2px;
+}
+
+/* --- CLASES PERSONALIZADAS --- */
+.bg-darker {
+    background-color: var(--darker) !important;
+}
+
+.bg-gradient-dark {
+    background: linear-gradient(145deg, #222, #111);
+}
+
+.bg-gradient-secondary {
+    background: linear-gradient(145deg, #333, #1a1a1a);
+}
+
+/* Clase para el texto de colaboradores */
+.text-warm-gold {
+    color: var(--warm-gold-text) !important;
+}
+
+/* --- COMPONENTES DE BOOTSTRAP PERSONALIZADOS --- */
+
+/* ======== NAVBAR ANIMADO CÁLIDO ======== */
+.navbar-animated-warm {
+    background: linear-gradient(-45deg, var(--bs-primary), var(--bs-info), var(--warm-gold), var(--bs-primary));
+    background-size: 400% 400%;
+    animation: warm-gradient-animation 15s ease infinite;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.4);
+}
+
+/* ======== TEXTO DEL MENÚ (BLANCO CON CONTORNO NEGRO) ======== */
+.navbar-nav .nav-link {
+    font-weight: 700;
+    text-transform: uppercase;
+    transition: all 0.2s ease-in-out;
+    color: #fff !important; /* Color de texto BLANCO */
+    /* Contorno negro sutil para que resalte sobre CUALQUIER color del gradiente */
+    text-shadow: 0 0 3px #000, 0 0 3px #000, 0 0 3px #000;
+}
+
+.navbar-nav .nav-link.active,
+.navbar-nav .nav-link:hover {
+    color: #ffffff !important; /* Se mantiene blanco brillante */
+    transform: translateY(-2px) scale(1.05);
+    /* Sombra blanca más fuerte para el efecto "glow" */
+    text-shadow: 0 0 8px rgba(255, 255, 255, 0.8), 0 0 10px rgba(255, 255, 255, 0.8);
+}
+
+
+/* Botones (rojos) */
+.btn-primary {
+    background-color: var(--bs-primary);
+    border-color: var(--bs-primary);
+    color: #fff; 
+    font-weight: 700;
+    transition: all 0.3s ease;
+}
+
+.btn-primary:hover {
+    background-color: #fff;
+    border-color: #fff;
+    color: var(--bs-primary); 
+    transform: scale(1.05);
+    box-shadow: 0 0 20px rgba(255, 0, 59, 0.5);
+}
+
+.btn-outline-light {
+    transition: all 0.3s ease;
+}
+.btn-outline-light:hover {
+    background-color: var(--bs-primary);
+    border-color: var(--bs-primary);
+    color: #fff;
+    transform: scale(1.05);
+}
+
+/* Formularios (borde rojo al enfocar) */
+.form-control.bg-darker {
+    border-color: var(--bs-secondary);
+}
+.form-control.bg-darker:focus {
+    background-color: var(--darker);
+    color: var(--bs-light);
+    border-color: var(--bs-primary);
+    box-shadow: 0 0 0 0.25rem rgba(255, 0, 59, 0.25);
+}
+
+/* Tarjetas (borde rojo al hacer hover) */
+.card, .feature-card {
+    transition: all 0.3s ease;
+    border: 1px solid var(--bs-secondary);
+}
+
+.card:hover, .feature-card:hover {
+    transform: translateY(-8px) scale(1.02);
+    border-color: var(--bs-primary);
+    box-shadow: 0 10px 30px rgba(255, 0, 59, 0.2);
+}
+
+/* ======== ESTILO PARA TARJETAS CLICKABLES (¡NUEVO!) ======== */
+.feature-card:hover {
+    cursor: pointer; /* Muestra la "manita" al pasar el mouse */
+}
+
+
+.card-img-top {
+    height: 280px;
+    object-fit: cover;
+}
+
+/* --- LANDING PAGE (INDEX.HTML) --- */
+
+/* ======== HERO PANTALLA COMPLETA 100VH (CON IMAGEN LOCAL) ======== */
+.hero-section-full {
+    /* ¡AQUÍ ESTÁ LA IMAGEN QUE SÍ TIENES! */
+    background-image: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url('../img/hero-dunk.jpg');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed; /* Efecto Parallax */
+    height: 100vh; /* <-- PANTALLA COMPLETA */
+}
+
+/* Carrusel de Ancho Completo */
+.full-width-carousel-section {
+    margin-left: calc(-50vw + 50%);
+    margin-right: calc(-50vw + 50%);
+    width: 100vw;
+}
+
+.carousel-img {
+    height: 80vh;
+    object-fit: cover;
+    filter: brightness(0.6);
+}
+
+.carousel-caption {
+    bottom: 15%;
+    text-shadow: 2px 2px 8px rgba(0,0,0,0.8);
+}
+
+/* ======== ACCORDION (Ahora con gradiente animado CÁLIDO) ======== */
+.accordion-custom .accordion-item {
+    background-color: var(--darker);
+    border: 1px solid var(--bs-secondary);
+    margin-bottom: 0.5rem;
+    border-radius: .375rem;
+}
+
+.accordion-custom .accordion-header {
+     border-radius: .375rem;
+}
+
+.accordion-custom .accordion-button {
+    background-color: #2a2a2a;
+    color: var(--bs-light);
+    font-family: 'Oswald', sans-serif;
+    text-transform: uppercase;
+    font-size: 1.1rem;
+    border-radius: .375rem;
+}
+
+.accordion-custom .accordion-button:not(.collapsed) {
+    /* APLICA LA MISMA ANIMACIÓN CÁLIDA DEL NAVBAR */
+    background: linear-gradient(-45deg, var(--bs-primary), var(--bs-info), var(--warm-gold), var(--bs-primary));
+    background-size: 400% 400%;
+    animation: warm-gradient-animation 15s ease infinite;
+    color: var(--bs-dark);
+    box-shadow: inset 0 -1px 0 rgba(0,0,0,.125);
+    font-weight: 700;
+}
+
+.accordion-custom .accordion-button:focus {
+    box-shadow: 0 0 0 0.25rem rgba(255, 0, 59, 0.25);
+}
+
+.accordion-custom .accordion-button::after {
+    background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='%23ffffff'%3e%3cpath fill-rule='evenodd' d='M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z'/%3e%3c/svg%3e");
+    transform: scale(1.2);
+}
+
+.accordion-custom .accordion-button:not(.collapsed)::after {
+     background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='%23111111'%3e%3cpath fill-rule='evenodd' d='M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z'/%3e%3c/svg%3e");
+}
+
+/* --- CONTACTO (MAPA) --- */
+iframe {
+    filter: grayscale(100%) brightness(0.8) contrast(1.2);
+    border-radius: .375rem;
+    border: 1px solid var(--bs-secondary);
+    transition: filter 0.3s ease;
+}
+iframe:hover {
+    filter: none;
+}
+
+/* ======== FOOTER COLABORADORES ======== */
+.collaborators-section {
+    padding-top: 1.5rem;
+    padding-bottom: 1.5rem;
+    border-top: 1px solid var(--bs-secondary);
+    margin-top: 1rem;
+}
+
+.collaborator-logo {
+    height: 40px; /* Contenedor para alinear */
+    display: inline-block;
+    vertical-align: middle;
+}
+
+.collaborator-logo img {
+    height: 100%; /* La imagen llena la altura del contenedor */
+    max-width: 120px; /* Evita que los logos anchos se pasen */
+    width: auto;
+    filter: invert(100%) grayscale(100%) brightness(180%); /* Hace los logos blancos y brillantes */
+    opacity: 0.7;
+    transition: all 0.3s ease;
+}
+
+.collaborator-logo img:hover {
+    opacity: 1;
+    transform: scale(1.05);
+    /* Quita el filtro blanco y añade un brillo dorado */
+    filter: invert(0%) grayscale(0%) brightness(100%) drop-shadow(0 0 10px var(--warm-gold)); 
+}
+
+/* ======== ESTILOS PARA MODALES (¡NUEVO!) ======== */
+.modal-content {
+    background-color: var(--darker);
+    border: 1px solid var(--bs-secondary);
+    box-shadow: 0 0 20px rgba(255, 0, 59, 0.2); /* Sombra roja sutil */
+}
+
+.modal-header {
+    border-bottom-color: var(--bs-secondary);
+}
+
+.modal-footer {
+    border-top-color: var(--bs-secondary);
+}
