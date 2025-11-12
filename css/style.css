@@ -153,10 +153,10 @@ h1, h2, h3, h4, h5, h6, .navbar-brand, .btn, .card-title, .modal-title {
 
 /* --- LANDING PAGE (INDEX.HTML) --- */
 
-/* ======== HERO PANTALLA COMPLETA 100VH (CON IMAGEN LOCAL) ======== */
+/* ======== HERO PANTALLA COMPLETA 100VH (¡NOMBRE CORREGIDO!) ======== */
 .hero-section-full {
-    /* ¡AQUÍ ESTÁ LA IMAGEN QUE SÍ TIENES! */
-    background-image: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url('../img/hero-dunk.jpg');
+    /* ¡AQUÍ ESTÁ LA IMAGEN CON EL NUEVO NOMBRE! */
+    background-image: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url('../img/hero-principal.jpg');
     background-size: cover;
     background-position: center;
     background-attachment: fixed; /* Efecto Parallax */
