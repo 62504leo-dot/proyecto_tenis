@@ -153,15 +153,35 @@ h1, h2, h3, h4, h5, h6, .navbar-brand, .btn, .card-title, .modal-title {
 
 /* --- LANDING PAGE (INDEX.HTML) --- */
 
-/* ======== HERO PANTALLA COMPLETA 100VH (CON IMAGEN LOCAL) ======== */
-.hero-section-full {
-    /* ¡AQUÍ ESTÁ LA IMAGEN QUE SÍ TIENES! */
-    background-image: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url('../img/hero-dunk.jpg');
-    background-size: cover;
-    background-position: center;
-    background-attachment: fixed; /* Efecto Parallax */
-    height: 100vh; /* <-- PANTALLA COMPLETA */
+/* ======== HERO CON VIDEO (NUEVO) ======== */
+.hero-video-wrap {
+    position: relative;
+    height: 100vh; /* Pantalla completa */
+    width: 100%;
+    overflow: hidden;
+    background-color: #000; /* Fondo de respaldo */
 }
+
+.hero-video-wrap video {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    min-width: 100%;
+    min-height: 100%;
+    width: auto;
+    height: auto;
+    z-index: 0;
+    transform: translate(-50%, -50%);
+    object-fit: cover; /* Cubre todo el contenedor */
+    filter: brightness(0.6); /* Oscurece el video */
+}
+
+.hero-content {
+    position: relative;
+    z-index: 1;
+    height: 100%; /* Ocupa todo el espacio del header */
+}
+
 
 /* Carrusel de Ancho Completo */
 .full-width-carousel-section {
@@ -266,7 +286,7 @@ iframe:hover {
     filter: invert(0%) grayscale(0%) brightness(100%) drop-shadow(0 0 10px var(--warm-gold)); 
 }
 
-/* ======== ESTILOS PARA MODALES (¡NUEVO!) ======== */
+/* ======== ESTILOS PARA MODALES ======== */
 .modal-content {
     background-color: var(--darker);
     border: 1px solid var(--bs-secondary);
